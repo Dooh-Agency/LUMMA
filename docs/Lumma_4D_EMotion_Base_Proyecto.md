@@ -408,3 +408,26 @@ Lumma ya tiene 4demotion.com: lo más simple es usar páginas dentro de ese domi
 *Nota sobre sensores (24/nov):* ninguna fuente dice que Luxury tenga 8 puntos y Recline no. Los "8 puntos" son de Magnify 8/M8, producto separado; 4D E-Motion trabaja en 4 puntos en todos los modelos, y el "+" suma M8 a cualquier modelo (Luxury + y Recliner + siguen sin confirmar, sección 2.1). Recline sí lleva la marca 4D E-Motion: Antonela lo dijo en la reunión del 2/sept ("le vamos a decir 4D E-Motion") y lo listó como opción para el exhibidor en el mail del 22/jul. Plantea dos caminos (mantener Lux/Recline protegiendo la combinación, o variante propia), que podrían responder al pedido de Antonela de "dos propuestas para cada caso" — a confirmar con ella.
 
 **Fuentes consultadas:** [CinemaCon Vendor Spotlight — Lumma (Cinema United)](https://cinemaunited.org/?p=16593) · [Showcase MX4D / Cinema de Lux](https://popcornclub.showcasecinemas.com/theatres/theatre-technology/MX4D) · [Kinoexport LUX COMFORT](https://www.archiexpo.com/prod/kinoexport-sro/product-143609-2154867.html) · [Skeie Sonate Lux](https://www.finn.no/recommerce/forsale/item/438574448) · [Figueras — CineSion Lux](https://figueras.com/project/cinesion-lux-sion-switzerland/) · [LUX Serial 88864513 / Reg. 6179343 (Markinton)](https://markinton.com/trademark/lux-88864513) · [LUX Serial 88589087 (Justia)](https://trademark.justia.com/885/89/lux-88589087.html) · [LUXE (Justia)](https://trademark.justia.com/862/66/luxe-86266371.html) · [RECLINE (Justia)](https://trademarks.justia.com/859/31/recline-85931388.html) · [RECLINE RELAX (Justia)](https://trademarks.justia.com/880/92/recline-88092462.html) · [RECLINE SELECTOR (Justia)](https://trademarks.justia.com/754/80/recline-selector-75480024.html) · [RECLINA-WAY (Justia)](https://trademarks.justia.com/732/38/reclina-way-73238639.html) · [Insight Management Consulting (Justia)](https://trademarks.justia.com/owners/insight-management-consulting-l-l-c-2856284)
+
+---
+
+## 13. Decisión final de naming y entrega de cierre (3/dic/2026)
+
+**Fuente:** [`fuentes/Mail_Antonela_dic2026_Eleccion_Lux_Recline.md`](fuentes/Mail_Antonela_dic2026_Eleccion_Lux_Recline.md) (respuesta al entregable de disponibilidad) + confirmaciones internas de Fernanda Barreiro (DOOH) del mismo día.
+
+**Confirmado por Lumma (por escrito):**
+- Nombres definitivos: **LUX** (línea Luxury) y **RECLINE** (línea Recliner). Cierra la grafía pendiente de la sección 11: es "Recline", no "Recliner". Motivo dado por Antonela: "funcionan mejor con la raíz 4D E-Motion" — implica el camino 1 del entregable de disponibilidad (usar y proteger la combinación con la marca).
+- Bajadas para uso de venta interno: **The Soft Series** (Lux) y **The Recline Series** (Recline), a incluir en la arquitectura.
+- Piden los "documentos de cierre para cada caso".
+
+**Confirmado por Fernanda (DOOH), 3/dic:**
+1. Los "documentos de cierre" son los entregables finales del alcance presupuestado (etapa Naming, punto 4.1) para los dos namings: un documento por línea.
+2. Regla del "+" vigente "por ahora": si el modelo incorpora M8, se escribe **"4D E-Motion Lux +"** (signo al final). Lux + / Recline + siguen sin estar estandarizados por Lumma (tema de costo, ver `Mapa_Estructura_Productos_Lumma_v2.md`).
+3. **Core queda fuera** del cierre.
+4. El logotipo del "+" lo hace **Florencia Yacante** (Lumma).
+
+**Implicancias:** el pedido anterior de "dos propuestas para cada caso" (sección 11) queda reemplazado por estos documentos de cierre. Las variantes registrables (Fourlux/Onecline, Motionlux/Motioncline) quedan como reserva.
+
+**Entregables de cierre (borrador, sin enviar):** [`entregables/Lumma_Cierre_Naming_Lux.html`](entregables/Lumma_Cierre_Naming_Lux.html) y [`entregables/Lumma_Cierre_Naming_Recline.html`](entregables/Lumma_Cierre_Naming_Recline.html).
+
+**Pendiente para cerrar el proyecto (administrativo):** cobro del 50% restante (USD 997,50) y moneda de facturación, que sigue sin figurar como definida en `/docs`.

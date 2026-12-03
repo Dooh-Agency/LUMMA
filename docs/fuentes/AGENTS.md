@@ -22,3 +22,4 @@ Transcripciones y mails **fuente primaria** del cliente (Lumma), volcados a text
 | `Reunion_2sept2026_transcripcion.md` | Reunión con Antonela y Florencia Yacante — feedback del entregable, partners vs. competidores, restricciones de naming |
 | `Reunion_18sept2026_transcripcion.md` | Devolución de Lumma sobre el segundo entregable — descartes de nombres, colisión con "lateral tilt", arquitectura de tres capas, tabla de criterios pedida |
 | `Mail_Antonela_18sept2026.md` | Mail enviado por Antonela justo después de la reunión del 18/9, con las combinaciones comerciales/de catálogo prometidas para Luxury y Recliner |
+| `Mail_Antonela_dic2026_Eleccion_Lux_Recline.md` | Respuesta de Antonela (compartida el 3/dic) al entregable de disponibilidad: elige LUX y RECLINE, suma las bajadas internas The Soft Series / The Recline Series y pide los documentos de cierre |

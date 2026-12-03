@@ -27,6 +27,8 @@ Toda la documentación del proyecto Lumma / 4D E-Motion. Tres subcarpetas con re
 | `Avance_Naming_Consolidado.html` | Documento interno consolidado (post reunión 2/sept) para compartir con el equipo por WhatsApp/mobile. No es entregable de cliente. Resume territorio v2 + ronda de nombres. |
 | `entregables/Lumma_Ajustes_y_Tanda_de_Nombres.html` | **Segundo entregable de cliente** — ajustes incorporados de la reunión del 2/sept + primera tanda de nombres curada + análisis "recliner en el nombre sí/no". Mismo estilo visual que el primer entregable. |
 | `entregables/Lumma_Disponibilidad_y_Registro_Lux_Recline.html` | **Entregable de cliente (borrador, 24/nov/2026, aún no enviado)** — chequeo de disponibilidad preliminar de Lux y Recline, por qué no se registran solos, cómo protegerlos (combinación con 4D E-Motion + marca mixta) y variantes registrables por sí solas. Base interna: sección 12 de `Lumma_4D_EMotion_Base_Proyecto.md`. |
+| `entregables/Lumma_Cierre_Naming_Lux.html` | **Entregable final de cliente (3/dic/2026, aún no enviado)** — documento de cierre de naming de la línea Luxury: nombre y significado, criterios, arquitectura de marca (4D E-Motion Lux, regla del "+", bajada interna The Soft Series), reglas de uso y escritura, protección y registro. Base interna: sección 13 de `Lumma_4D_EMotion_Base_Proyecto.md`. |
+| `entregables/Lumma_Cierre_Naming_Recline.html` | **Entregable final de cliente (3/dic/2026, aún no enviado)** — documento de cierre de naming de la línea Recliner: mismo esquema que el de Lux, con bajada interna The Recline Series y denominación técnica S1 / ONE. Base interna: sección 13 de `Lumma_4D_EMotion_Base_Proyecto.md`. |
 
 **Históricos (no editar, solo consultar si hace falta ver el razonamiento previo):**
 
