@@ -430,4 +430,31 @@ Lumma ya tiene 4demotion.com: lo más simple es usar páginas dentro de ese domi
 
 **Entregables de cierre (borrador, sin enviar):** [`entregables/Lumma_Cierre_Naming_Lux.html`](entregables/Lumma_Cierre_Naming_Lux.html) y [`entregables/Lumma_Cierre_Naming_Recline.html`](entregables/Lumma_Cierre_Naming_Recline.html).
 
+*Actualización 10/dic/2026 (pedido de Fernanda Barreiro):* los dos documentos de cierre pasan a 12 páginas. Cambios:
+- **Contenido nuevo:**
+  - ficha resumen con control del documento (v1.0, estado "pendiente de aprobación");
+  - sección 5 "Cómo se escribe" (tabla de nomenclatura por contexto);
+  - sección 8 "Cómo llegamos" (proceso agosto–diciembre);
+  - bloque de aprobación con campos en blanco para la firma de Lumma.
+- **Renumeración:** Protección pasa a ser la sección 6 y Convivencia la 7.
+- **Terminología:** se reemplaza "línea" por "modelo", porque hoy cada uno es un solo producto con dos versiones (con y sin Magnify 8). La bajada se explica como "agrupa el modelo y sus versiones".
+- **Primera frase:** pasa a "el nombre elegido para el modelo...".
+- **Dominio:** 4demotion{lux|recline}.com queda como opcional.
+- **Reglas de escritura unificadas entre los dos documentos:**
+  - Recline suma mayúscula inicial, no traducir y no mostrar la bajada al público;
+  - Lux suma no asociar con relax (preocupación de Florencia Yacante sobre "soft", reunión 2/sept).
+- **Criterio nuevo de DOOH, a validar con Lumma:** "lux-plus" / "recline-plus" solo en URLs y nombres de archivo.
+
+*Actualización 10/dic/2026, mismo día:* a pedido de Fernanda Barreiro se elimina la página "Cierre" (entrega final, próximos pasos y bloque de aprobación). Los documentos quedan en 11 páginas. La ficha resumen mantiene el estado "pendiente de aprobación de Lumma".
+
+*Actualización 10/dic/2026 (decisión de Fernanda Barreiro):* se suma un claim por modelo para el público en sala:
+- **Los claims:** 4D E-Motion Lux: **"Feel it real. In full comfort."** · 4D E-Motion Recline: **"Feel it real. At your angle."**
+- **Origen:** derivan del slogan de 4D E-Motion "Feel it real in 4D E-Motion", tomado de las guías de marketing (`brand/4D E-Motion_MarketingGuidelines-ENG.txt`).
+- **Descartado:** "In full rest", porque evoca descanso y va contra la advertencia sobre relax, y porque no es natural en inglés.
+- **Dónde se incorpora:** en la ficha, en la arquitectura (nivel "Claim · público en sala"), en el cartel de ejemplo de la sección 4 y en la tabla de nomenclatura.
+- **Pendiente:**
+  - Lumma tiene que validar los claims, porque el claim no estaba en el alcance cotizado del punto 4.1;
+  - versión en español sin definir (propuesta: "Siéntelo real. Con todo el confort." / "Siéntelo real. En tu ángulo.").
+- **Ajustes de diseño:** para que las páginas entren en A4 se ajustaron márgenes y se sacó "Elaborado por" del control del documento.
+
 **Pendiente para cerrar el proyecto (administrativo):** cobro del 50% restante (USD 997,50) y moneda de facturación, que sigue sin figurar como definida en `/docs`.
